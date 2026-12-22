@@ -8,7 +8,7 @@
         "test": "node --test resources/js/tests/*.test.js"
     },
     "dependencies": {
-        "terra-draw": "1.40.0",
+        "terra-draw": "1.41.0",
         "terra-draw-google-maps-adapter": "1.7.0"
     },
     "devDependencies": {
